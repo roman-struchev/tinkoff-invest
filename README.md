@@ -186,8 +186,8 @@ keytool -importcert -trustcacerts -cacerts -storepass changeit \
 
 На данный момент торгуются несколько стратегий, которые обгоняют рынок.
 Актуальное состояние можно посмотреть:
-- Sandbox: https://invest-sandbox.struchev.site (песочница, арбитраж валюты, **ветка sandbox-2026-1**)
-- Live: https://invest.struchev.site (боевые стратегии, ветка master)
+- Sandbox: https://invest-sandbox.struchev.com (песочница, арбитраж валюты, **ветка sandbox-2026-1**)
+- Live: https://invest.struchev.com (боевые стратегии, ветка master)
 
 # Мониторинг приложения
 Подключен Spring Actuator. По умолчанию открыты:
@@ -195,4 +195,4 @@ keytool -importcert -trustcacerts -cacerts -storepass changeit \
 - `/actuator/prometheus`
 
 # Статистика по брокерскому счету
-Для отображения детальной статистики по любому из брокерских счетов разработан отдельный сервис https://invest-stats.struchev.site
+Для отображения детальной статистики по любому из брокерских счетов разработан отдельный сервис https://invest-stats.struchev.com
